@@ -10,3 +10,6 @@ input length: 329
 input length: 165
 200  9963B  https://archive.org/metadata/ChristianAstrologyByWilliamLilly
 404  146B  https://archive.org/download/ChristianAstrologyByWilliamLilly/ChristianAstrologyByWilliamLilly_djvu.txt
+=== run 2026-12-01T12:30:08Z ===
+input length: 104
+200  1793970B  https://archive.org/download/ChristianAstrologyByWilliamLilly/Lilly_William-Christian_astrology_djvu.txt
