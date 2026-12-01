@@ -6,3 +6,7 @@ input length: 329
 200  367203B  https://archive.org/download/astrologersguide00lill/astrologersguide00lill_djvu.txt
 200  364140B  https://archive.org/download/b24884054/b24884054_djvu.txt
 200  242883B  https://archive.org/download/b30335735/b30335735_djvu.txt
+=== run 2026-12-01T12:29:00Z ===
+input length: 165
+200  9963B  https://archive.org/metadata/ChristianAstrologyByWilliamLilly
+404  146B  https://archive.org/download/ChristianAstrologyByWilliamLilly/ChristianAstrologyByWilliamLilly_djvu.txt
