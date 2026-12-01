@@ -17,15 +17,19 @@ jobs:
           URLS: ${{ github.event.inputs.urls }}
         run: |
           mkdir -p downloads
+          echo "=== run $(date -u +%FT%TZ) ===" >> downloads/_log.txt
+          echo "input length: ${#URLS}" >> downloads/_log.txt
           i=0
           for u in $URLS; do
             i=$((i+1))
             name=$(basename "${u%%\?*}")
             [ -z "$name" ] && name="file$i"
-            echo "Downloading $u -> downloads/$name"
-            curl -L --fail --retry 3 -A "Mozilla/5.0" -o "downloads/$name" "$u" || echo "FAILED: $u"
+            code=$(curl -L -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" --retry 2 -s -o "downloads/$name" -w "%{http_code}" "$u")
+            size=$(stat -c%s "downloads/$name" 2>/dev/null || echo 0)
+            echo "$code  ${size}B  $u" >> downloads/_log.txt
+            if [ "$code" != "200" ]; then rm -f "downloads/$name"; fi
           done
-          ls -la downloads
+          cat downloads/_log.txt
       - name: Commit back
         run: |
           git config user.name "github-actions"
