@@ -1,0 +1,8 @@
+=== run 2026-12-01T11:58:46Z ===
+input length: 329
+200  41500B  https://archive.org/metadata/astrologersguide00lill
+200  40941B  https://archive.org/metadata/b24884054
+200  47209B  https://archive.org/metadata/b30335735
+200  367203B  https://archive.org/download/astrologersguide00lill/astrologersguide00lill_djvu.txt
+200  364140B  https://archive.org/download/b24884054/b24884054_djvu.txt
+200  242883B  https://archive.org/download/b30335735/b30335735_djvu.txt
